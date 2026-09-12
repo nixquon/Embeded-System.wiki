@@ -1,8 +1,12 @@
 
-## 실습 전 기본 개념 및 유의 사항
+## 실습 전 기본 개념
 ### 1. Raspberry Pi 4
 #### 1.1. 하드웨어
-##### 1.1.1. GPIO
+ * SoC
+ CPU, GPU, 메모리 컨트롤러가 단일로 통합된 칩
+ * microSD
+ Raspberry Pi의 주요 저장
+ * GPIO
 #### 1.2. OS
 #### 1.3. 부팅 과정
 ### 2. 리눅스 명령
@@ -33,7 +37,7 @@ Raspberry Pi 4 미보유로 인해 보유중인 Raspberry Pi 3 Model B Vi.2로 �
     <br><img width="682px" src=https://github.com/user-attachments/assets/dccca1f1-0465-426a-a682-d4d81abc9a8e /><br>
 
  1. 사용자계정 설정
-    <br><img width="682px" src=https://github.com/user-attachments/assets/169a5b7f-dd85-462f-b3d3-882d0cb017bf /><br>
+    <br><img width="682px" src=https://github.com/user-attachments/assets/5feae6a1-dc0f-4aca-acfb-f4357e29bc22 /><br>
     user 계정 생성
 
  1. WI-FI 설정
@@ -129,8 +133,14 @@ python3 hello.py
 * 결과
 <br><img width="400" alt="image" src="https://github.com/user-attachments/assets/0b38a56a-388a-4dc6-8427-fdfed4b47540" /><br>
 
-
-
+### 4. 패키지 목록 갱신 및 업그레이드
+```
+# 패키지 목록 갱신과 업그레이드
+sudo apt update
+sudo apt upgrade
+```
+ * 패키지 목록 갱신 및 268개 패키지 업그레이드(업그레이드 결과 생략)
+<br><img width="670" alt="image" src="https://github.com/user-attachments/assets/51c6c30e-38d8-4c40-9b34-04c86f9a8e1e" /><br>
  
 
 
