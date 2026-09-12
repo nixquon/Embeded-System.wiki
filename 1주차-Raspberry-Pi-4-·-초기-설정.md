@@ -49,56 +49,63 @@ Raspberry Pi 4 미보유로 인해 보유중인 Raspberry Pi 3 Model B Vi.2로 �
 
 
 ### 2. 부팅
- 주변 장비(키보드, 마우스) 부족으로 인한 SSH 접속으로 진행
- <img width="1057" alt="image" src="https://github.com/user-attachments/assets/1470f9fc-45a9-4845-9e8c-17ad1f02ca58" />
- <img width="900" src="https://github.com/user-attachments/assets/6478961e-a70e-4d1f-b4b7-2e9e1715e2c6" /><br>
- WI-FI 접속 및 Desktop 로드 확인
- 
- * 장치 이름, IP 주소 확인
+ 주변 장비(키보드, 마우스) 부족으로 인한 주요 내용은 SSH 접속으로 진행
+ * WI-FI 접속 및 Desktop 로드 확인
+ <br><img width="1057" alt="image" src="https://github.com/user-attachments/assets/1470f9fc-45a9-4845-9e8c-17ad1f02ca58" /><br>
+ <br><img width="900" src="https://github.com/user-attachments/assets/6478961e-a70e-4d1f-b4b7-2e9e1715e2c6" /><br>
+--- 
+
+SSH 접속 후 시스템 확인
+
 ```
 # 장치 이름과 IP 주소
 hostname
 hostname -I
 ```
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/bb55a8bd-3207-4817-a3c2-b4f67e26d778" /><br>
+ * 장치 이름, IP 주소 확인
+<br><img width="300" alt="image" src="https://github.com/user-attachments/assets/bb55a8bd-3207-4817-a3c2-b4f67e26d778" /><br>
 
- * 운영체제, 커널 확인
+
 ```
 # 운영체제와 커널
 cat /etc/os-release
 uname -a
 ```
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/e0b029de-cc62-460d-a651-13c4fa6cd364" /><br>
+ * 운영체제, 커널 확인
+<br><img width="500" alt="image" src="https://github.com/user-attachments/assets/e0b029de-cc62-460d-a651-13c4fa6cd364" /><br>
 
 
- * CPU, 메모리, 저장공간 확인
 ```
 # CPU, 메모리, 저장공간
 lscpu
 free -h
 df -h
 ```
-<img width="350" alt="image" src="https://github.com/user-attachments/assets/34347dc0-1a64-4623-a12c-5c14d9326968" /><br>
-_(이하생략)_<br>
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/601ea8b0-aa0f-4d49-947d-705f28d330fb" /><br>
+ * CPU, 메모리, 저장공간 확인
+<br><img width="350" alt="image" src="https://github.com/user-attachments/assets/34347dc0-1a64-4623-a12c-5c14d9326968" /><br>
+_(이하생략)_
+<br><img width="700" alt="image" src="https://github.com/user-attachments/assets/601ea8b0-aa0f-4d49-947d-705f28d330fb" /><br>
 
- * 날짜와 시간 확인
+
 ```
 # 날짜와 시간
 timedatectl status
 ```
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/b800dfe1-ef7d-45b5-9641-91063bbc0848" /><br>
+ * 날짜와 시간 확인
+<br><img width="400" alt="image" src="https://github.com/user-attachments/assets/b800dfe1-ef7d-45b5-9641-91063bbc0848" /><br>
 
- * Python 버전 확인
+
 ```
 # Python
 python3 --version
 ```
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/79261f4c-20d6-4c13-b153-c89ed293892c" />
+ * Python 버전 확인
+<br><img width="300" alt="image" src="https://github.com/user-attachments/assets/79261f4c-20d6-4c13-b153-c89ed293892c" /><br>
+
 
 ---
 ### 3. Python 파일 생성 및 실행
- * 'user/source' 폴더 생성 및 이동<br>
+ * 'user/source' 폴더 생성 및 이동
 ```
 mkdir Source
 cd Source
@@ -120,7 +127,7 @@ print("Time:", datetime.now())
 python3 hello.py
 ```
 * 결과
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/0b38a56a-388a-4dc6-8427-fdfed4b47540" />
+<br><img width="400" alt="image" src="https://github.com/user-attachments/assets/0b38a56a-388a-4dc6-8427-fdfed4b47540" /><br>
 
 
 
