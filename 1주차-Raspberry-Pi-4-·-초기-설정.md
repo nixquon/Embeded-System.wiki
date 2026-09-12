@@ -98,7 +98,13 @@ python3 --version
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/79261f4c-20d6-4c13-b153-c89ed293892c" />
 
 ---
- #### Python 파일 생성 및 실행
+ #### 2.3. Python 파일 생성 및 실행
+ * 'user/source' 폴더 생성 및 이동<br>
+```
+mkdir Source
+cd Source
+```
+ * Vim / nano 등 텍스트 에디터를 통해 다음 내용의 'First Python.py' 파일 생성, 이후 실행
 ```
 # hello.py
 from datetime import datetime
@@ -113,13 +119,10 @@ print("Time:", datetime.now())
 ```
 # 실행
 python3 hello.py
-
-# 예상 결과
-# Hello, Raspberry Pi!
-# Host: raspberrypi
-# Python: 3.x.x
-# Time: 2026-...
 ```
+* 결과
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/0b38a56a-388a-4dc6-8427-fdfed4b47540" />
+
 
 
  
