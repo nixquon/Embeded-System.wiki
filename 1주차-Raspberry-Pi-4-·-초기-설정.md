@@ -9,8 +9,7 @@
 
 ## 실습
 Raspberry Pi 4 미보유로 인해 보유중인 Raspberry Pi 3 Model B Vi.2로 대체
-### 2. 단계
-#### 2.1. OS 세팅
+### 1. OS 세팅
  [Raspberry Pi OS 공식 페이지](https://www.raspberrypi.com/software/)에서 Raspberry Pi Imager 설치
  Raspberry Pi Imager 통한 OS 세팅
 
@@ -49,7 +48,7 @@ Raspberry Pi 4 미보유로 인해 보유중인 Raspberry Pi 3 Model B Vi.2로 �
     준비한 micro SD에 OS 이미지 기록
 
 
-#### 2.2. 부팅
+### 2. 부팅
  주변 장비(키보드, 마우스) 부족으로 인한 SSH 접속으로 진행
  <img width="1057" alt="image" src="https://github.com/user-attachments/assets/1470f9fc-45a9-4845-9e8c-17ad1f02ca58" />
  <img width="900" src="https://github.com/user-attachments/assets/6478961e-a70e-4d1f-b4b7-2e9e1715e2c6" /><br>
@@ -98,7 +97,7 @@ python3 --version
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/79261f4c-20d6-4c13-b153-c89ed293892c" />
 
 ---
- #### 2.3. Python 파일 생성 및 실행
+### 3. Python 파일 생성 및 실행
  * 'user/source' 폴더 생성 및 이동<br>
 ```
 mkdir Source
