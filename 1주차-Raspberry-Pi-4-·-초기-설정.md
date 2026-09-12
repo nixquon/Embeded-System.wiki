@@ -2,14 +2,20 @@
 ## 실습 전 기본 개념
 ### 1. Raspberry Pi 4
 #### 1.1. 하드웨어
- * SoC
+ * SoC<br>
  CPU, GPU, 메모리 컨트롤러가 단일로 통합된 칩
- * microSD
- Raspberry Pi의 주요 저장
- * GPIO
+ * microSD<br>
+ Raspberry Pi의 주요 저장장치
+ 운영체제, 프로그램, 사용자 파일 등이 저장 됨
+ * GPIO<br>	
+ <br><img width="800px" src=https://www.raspberrypi.com/documentation/computers/images/GPIO-Pinout-Diagram-2.png /><br>
+ <br><img width="800px" src=https://www.raspberrypi.com/documentation/computers/images/GPIO.png /><br>
+ 40핀 헤더로 구성되며 40핀 중 26핀 범용 입/출력 지원
+ 입/출력 범위는 0V ~ 3.3V
+ 
 #### 1.2. OS
+* 
 #### 1.3. 부팅 과정
-### 2. 리눅스 명령
 
 ## 실습
 Raspberry Pi 4 미보유로 인해 보유중인 Raspberry Pi 3 Model B Vi.2로 대체
@@ -142,5 +148,9 @@ sudo apt upgrade
  * 패키지 목록 갱신 및 268개 패키지 업그레이드(업그레이드 결과 생략)
 <br><img width="670" alt="image" src="https://github.com/user-attachments/assets/51c6c30e-38d8-4c40-9b34-04c86f9a8e1e" /><br>
  
-
+### 5. 전원 분리
+```
+sudo shutdown -h now
+```
+ * shutdown 명령 이후 LED 소등 확인 후 전원 분리
 
