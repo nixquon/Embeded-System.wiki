@@ -1,6 +1,7 @@
 
 ## 실습 전 기본 개념
 ### 1. Raspberry Pi 4
+Raspberry Pi는 싱글보드 컴퓨터로 Linux·Python 개발 환경을 제공한다. GPIO를 통해 센서·LED·모터·통신 모듈를 연결할 수 있으면서도 마이크로컨트롤러와 대비되게 웹 서버 · DB · Git · AI도 구동 가능하다.
 #### 1.1. 하드웨어
  * SoC<br>
  CPU, GPU, 메모리 컨트롤러가 단일로 통합된 칩
