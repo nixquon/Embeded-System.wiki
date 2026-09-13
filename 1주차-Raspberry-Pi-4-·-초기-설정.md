@@ -14,8 +14,25 @@
  입/출력 범위는 0V ~ 3.3V
  
 #### 1.2. OS
-* 
+ * Raspberry Pi OS
+  * Raspberry Pi Desktop<br>
+    GUI(Desktop)이 제공되는 OS
+  * Raspberry Pi Lite<br>
+    GUI(Desktop) 환경이 제공되지 않고 CLI를 통해 사용
+ * 그 외 Ubuntu 등의 OS
+
 #### 1.3. 부팅 과정
+ 1. 전원 공급
+ 1. EEOROM 부트로더<br>
+    저장장치 탐색
+ 1. microSD boot 파티션<br>
+    부팅 파일 읽기
+ 1. Linux 커널
+ 1. 장치 드라이버<br>
+    장치 활성화
+ 1. systemd 서비스<br>
+    서비스 및 데몬 시작
+ 1. 로그인, 데스크톱 or 터미널 환경 실행
 
 ## 실습
 Raspberry Pi 4 미보유로 인해 보유중인 Raspberry Pi 3 Model B Vi.2로 대체
@@ -152,5 +169,5 @@ sudo apt upgrade
 ```
 sudo shutdown -h now
 ```
- * shutdown 명령 이후 LED 소등 확인 후 전원 분리
+ * shutdown 명령 이후 활동 LED 소등 확인 후 전원 분리
 
