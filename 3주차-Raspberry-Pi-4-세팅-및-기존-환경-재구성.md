@@ -1,7 +1,18 @@
 [1주차](https://github.com/nixquon/Embeded-System/wiki/1%EC%A3%BC%EC%B0%A8-Raspberry-Pi-4-%C2%B7-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95), [2주차](https://github.com/nixquon/Embeded-System/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD)에 Rasberry Pi 3를 통해 실습 하였던 것을 Rasberry Pi 4에 맞게 다시 구성하고 환경을 옮김
 
+순서는 다음과 같다
+ * OS 세팅
+ * 부팅 및 SSH 접속
+   * 노트북 연결환경 구성
+ * Remote SSH
+ * 원격 저장소 git clone
+ * 파일 수정 및 실행
+   * Python 가상 환경 설정 및 실행
+ * 원격 저장소 push
+
+
 ## OS 세팅
-[1주차](https://github.com/nixquon/Embeded-System/wiki/1%EC%A3%BC%EC%B0%A8-Raspberry-Pi-4-%C2%B7-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95#1-os-%EC%84%B8%ED%8C%85) 내용과 유사하면 공통점, 차이점을 정리하면 아래와 같다.
+[1주차](https://github.com/nixquon/Embeded-System/wiki/1%EC%A3%BC%EC%B0%A8-Raspberry-Pi-4-%C2%B7-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95#1-os-%EC%84%B8%ED%8C%85) 내용과 유사하며 공통점, 차이점을 정리하면 아래와 같다.
 
 공통점
  * 가정 내 WI-FI를 기본적으로 설정
@@ -72,5 +83,118 @@ nmcli connection modify "BOOK-MBS2UB3NM2 5223" ipv4.method manual
  * `sudo nmcli connection modify "BOOK-MBS2UB3NM2 5223" ipv4.addresses 192.168.137.43/24`, `sudo nmcli connection modify "BOOK-MBS2UB3NM2 5223" ipv4.gateway 192.168.137.1`<br>ip와 gateway 설정
  * `nmcli connection modify "BOOK-MBS2UB3NM2 5223" ipv4.method manual`<br>`ip.method`를 `auto`에서 `manual`로 바꿈으로써 고정 IP 설정
 
+
+<img width="300" src="https://github.com/user-attachments/assets/0b275009-5bb7-4f66-89b0-3e70b9d056a8" />
+
+ * SSH 별칭(alias) 설정<br>
+ `user@192.168.137.43:22`
+
+## Remote SSH
+자세한 내용은 [2주차](https://github.com/nixquon/Embeded-System/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#remote-ssh) 참고
+
+위에서 설정한 `rpi4-js10122_mobile`로 Remote SSH 접속 및 세팅
+
+<img width="1121" src="https://github.com/user-attachments/assets/aaf3e3f0-cb2c-460b-93b2-acf3fc7d8eb3" />
+
+세팅 이후 VS code 작업 디렉터리 및 터미널 디렉터리를 `/home/user`로 설정
+
+## 원격 저장소 git clone
+[2주차](https://github.com/nixquon/Embeded-System/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#3-git-github-%EC%84%B8%ED%8C%85)에서 작업하고 push한 git을 clone
+
+```bash
+git clone "https://github.com/nixquon/Embeded-System.git"
+```
+<img width="619" alt="image" src="https://github.com/user-attachments/assets/15c8221d-b7c8-409f-9e68-c3270627ee4f" />
+<img width="300" src="https://github.com/user-attachments/assets/b4ff0372-7e02-437a-8ecd-773a00335681" />
+
+## 파일 수정 및 실행
+`/home/user/Embeded-System` 디렉터리명을 `projects`로 변경
+VS code 작업 디렉터리를 `/home/user/projects`로 설정
+
+주요 변경 사항
+ * `projects/week02/system_info.py` 생성
+ * `projects/week02/remote-check.py` 삭제
+ * `projects/week02/remote_check.py` 생성
+ * `projects/week02/.gitignore` 생성
+ * `projects/requirements.txt` 삭제
+
+`system_info.py`와 `remote-check.py`의 코드 및 실행 결과는 다음과 같음
+
+```python
+## system_info.py
+import platform
+import socket
+from datetime import datetime
+
+print("호스트:", socket.gethostname())
+print("운영체제:", platform.system())
+print("CPU:", platform.machine())
+print("시간:", datetime.now().isoformat(timespec="seconds"))
+```
+<img width="415" src="https://github.com/user-attachments/assets/47bd59f0-5eb0-4345-a740-bccdfd85543f" />
+
+```python
+## remote_check.py
+import platform
+import socket
+import sys
+from datetime import datetime
+from pathlib import Path
+
+print("Host:", socket.gethostname())
+print("OS:", platform.system())
+print("CPU:", platform.machine())
+print("Project:", Path.cwd())
+print("File:", Path(__file__).resolve())
+print("Python:", sys.executable)
+print("Virtual environment:", sys.prefix != sys.base_prefix)
+print("Time:", datetime.now().isoformat(timespec="seconds"))
+```
+<img width="474" src="https://github.com/user-attachments/assets/974e3f49-f2ee-44cb-98fd-0ae01f473421" />
+
+
+### Python 가상 환경 설정 및 실행
+```bash
+cd week02
+python3 -m venv .venv
+source .venv/bin/activate
+pip freeze > requirements.txt
+
+python remote_check.py
+
+deactivate
+```
+<img width="553" src="https://github.com/user-attachments/assets/1f016e6b-df34-4914-a36d-f3d90340089a" />
+
+가상 환경을 실행 하지 않았을 경우와 실행 하였을 경우의 `remote_check.py` 출력 결과가 상이
+
+### 원격 저장소 push
+추후 리포지토리 관리를 위해 `week02`가 아닌 `projects` 디렉터리를 git으로 관리 하고 push함
+VS code 환경에서는 확장으로 Github 인증이 되므로 GitHub CLI(gh)는 별도로 이용하지 않음
+
+```bash
+git config user.name "nixquon"
+git config user.email "nixquon@gmail.com"
+git remote -v
+```
+ * 해당 리포지토리는 clone 되었으므로 `user.name`, `user.email`만 설정하고 별도로 `git remote add`를 하지않음<br>
+`git remote -v`를 통해 확인만 함
+
+
+```bash
+git status
+git add -A
+git diff --cached
+git commit -m "week 3 pi4 config"
+```
+ * 변경사항 스테이징 영역 추가 후 커밋
+
+```bash
+git push -u origin main
+git rev-parse HEAD
+git ls-remote origin refs/heads/main
+```
+ * push 후 commit 해시 비교
+[github Commit a32e061](https://github.com/nixquon/Embeded-System/commit/a32e061d329465bb97ce6ebf5fd24288c512b619)
 
 
