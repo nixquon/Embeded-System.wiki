@@ -92,7 +92,7 @@ nmcli connection modify "BOOK-MBS2UB3NM2 5223" ipv4.method manual
 ## Remote SSH
 자세한 내용은 [2주차](https://github.com/nixquon/Embeded-System/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#remote-ssh) 참고
 
-위에서 설정한 `rpi4-js10122_mobile`로 Remote SSH 접속 및 세팅
+위에서 설정한 별칭 `rpi4-js10122_mobile`로 Remote SSH 접속 및 세팅
 
 <img width="1121" src="https://github.com/user-attachments/assets/aaf3e3f0-cb2c-460b-93b2-acf3fc7d8eb3" />
 
