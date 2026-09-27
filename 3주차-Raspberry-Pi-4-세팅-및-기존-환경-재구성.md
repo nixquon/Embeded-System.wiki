@@ -198,5 +198,13 @@ git ls-remote origin refs/heads/main
 <img width="523" src="https://github.com/user-attachments/assets/9d0c8169-3c01-44b9-9f15-ed9f63a3e4fc" /><br>
 [github Commit a32e061](https://github.com/nixquon/Embeded-System/commit/a32e061d329465bb97ce6ebf5fd24288c512b619)
 
-
+## 환경 설정 결과 정리
+ * Host - rpi4-js10122
+ * User - user
+ * SSH alias - rpi4-js10122_home
+   * IP - 14.37.X.X:63210(가정 내 wifi 기준)
+ * SSH alias - rpi4-js10122_mobile
+   * IP - 192.168.137.43(노트북 핫스팟 기준)
+ * Remote Repository - [[https://github.com/nixquon/Embeded-System]]
+ 
 
