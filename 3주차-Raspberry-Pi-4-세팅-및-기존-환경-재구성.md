@@ -195,6 +195,8 @@ git rev-parse HEAD
 git ls-remote origin refs/heads/main
 ```
  * push 후 commit 해시 비교<br>
+<img width="523" src="https://github.com/user-attachments/assets/9d0c8169-3c01-44b9-9f15-ed9f63a3e4fc" /><br>
 [github Commit a32e061](https://github.com/nixquon/Embeded-System/commit/a32e061d329465bb97ce6ebf5fd24288c512b619)
+
 
 
