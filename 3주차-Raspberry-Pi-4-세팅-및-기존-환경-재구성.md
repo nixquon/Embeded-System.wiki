@@ -170,7 +170,7 @@ deactivate
 
 ## 원격 저장소 push
 추후 리포지토리 관리를 위해 `week02`가 아닌 `projects` 디렉터리를 git으로 관리 하고 push 함<br>
-VS code 환경에서는 확장으로 Github 인증이 되므로 GitHub CLI(gh)는 별도로 이용하지 않음
+VS code 환경에서는 확장으로 Github 로그인 및 인증이 되므로 GitHub CLI(gh)는 별도로 이용하지 않음
 
 ```bash
 git config user.name "nixquon"
