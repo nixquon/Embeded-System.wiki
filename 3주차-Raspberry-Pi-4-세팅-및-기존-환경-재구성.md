@@ -99,7 +99,7 @@ nmcli connection modify "BOOK-MBS2UB3NM2 5223" ipv4.method manual
 세팅 이후 VS code 작업 디렉터리 및 터미널 디렉터리를 `/home/user`로 설정
 
 ## 원격 저장소 git clone
-[2주차](https://github.com/nixquon/Embeded-System/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#3-git-github-%EC%84%B8%ED%8C%85)에서 작업하고 push한 git을 clone
+[2주차](https://github.com/nixquon/Embeded-System/wiki/2%EC%A3%BC%EC%B0%A8-%EC%9B%90%EA%B2%A9%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD#3-git-github-%EC%84%B8%ED%8C%85)에서 작업하고 push한 리포지토리를 clone힘
 
 ```bash
 git clone "https://github.com/nixquon/Embeded-System.git"
