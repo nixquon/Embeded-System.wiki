@@ -168,9 +168,8 @@ deactivate
 
 가상 환경을 실행 하지 않았을 경우와 실행 하였을 경우의 `remote_check.py` 출력 결과가 상이
 
-### 원격 저장소 push
-
-추후 리포지토리 관리를 위해 `week02`가 아닌 `projects` 디렉터리를 git으로 관리 하고 push함
+## 원격 저장소 push
+추후 리포지토리 관리를 위해 `week02`가 아닌 `projects` 디렉터리를 git으로 관리 하고 push 함<br>
 VS code 환경에서는 확장으로 Github 인증이 되므로 GitHub CLI(gh)는 별도로 이용하지 않음
 
 ```bash
