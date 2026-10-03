@@ -82,6 +82,59 @@ finally:
 
 
 ```
-### 3. 상태 패턴
+### 3. 점멸 패턴
+다음 3개의 점멸 패턴을 예측하고 실제로 구현하여 확인한다.
+ * 1.0s / 1.0s · 5회
+ * 0.2s / 0.8s · 10회
+ * (0.1s / 0.1s) × 3, 이후 1.5s 휴지
+#### 예측
+<img width="708" src="https://github.com/user-attachments/assets/ccb41e2c-5fba-4a87-991c-e4a702fefa17" />
+
+#### 확인
+```python
+from gpiozero import LED
+from time import sleep
+
+led = LED(17)
+
+def normalBlink():
+    led.blink(on_time = 1.0, off_time = 1.0, n = 5)
+
+def unbalancedBlink():
+    led.blink(on_time = 0.2, off_time = 0.8, n = 10)
+
+def warningBlink():
+    while True:
+        led.blink(on_time = 0.1, off_time = 0.1, n = 3)
+        sleep(1.5)
+
+try:
+    normalBlink()
+    sleep(10)
+    unbalancedBlink()
+    sleep(10)
+    warningBlink()
+finally:
+    led.off()
+    led.close()
+```
+https://github.com/user-attachments/assets/f40eada3-c89b-435a-9731-1ea319ca6084
+
 ### 4. PWM LED
+```python
+from gpiozero import PWMLED
+from time import sleep
+
+led = PWMLED(17)
+
+try:
+    for value in [0.0, 0.25, 0.5, 0.75, 1.0]:
+        led.value = value
+        print(f"duty={value:.2f}")
+        sleep(2)
+    led.pulse(fade_in_time=1, fade_out_time=1)
+    sleep(6)
+finally:
+    led.close()
+```
 
