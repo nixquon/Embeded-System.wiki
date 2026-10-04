@@ -1,3 +1,4 @@
+https://github.com/nixquon/Embeded-System/tree/main/week03<br>
 GPIO 출력 제어를 하고 LED 회로를 구성하여 LED 점등을 제어한다.
 ## 회로 구성
  1. GPIO 17(11번 핀)과 GND(9번 핀)를 각각 브레드보드 5번괴 9번에 연결
