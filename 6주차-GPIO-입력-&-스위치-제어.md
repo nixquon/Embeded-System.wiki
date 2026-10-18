@@ -1,3 +1,5 @@
+https://github.com/nixquon/Embeded-System/tree/main/week06 <br>
+GPIO 입력을 제어하고 스위치 회로를 구성한다.
 # 회로구성
 <img width="400" src="https://github.com/user-attachments/assets/9800dbb8-395a-4da6-80fb-7dae980e66d8" />
 <img width="320" src="https://github.com/user-attachments/assets/aa5789c6-ced1-4406-aab4-1accef08474b" />
