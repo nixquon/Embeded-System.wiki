@@ -165,7 +165,7 @@ with CSV_PATH.open(
 ```
 <img width="500" src="https://github.com/user-attachments/assets/a1aa80b4-9662-436b-bace-126008de6eef" />
 
-#SQLite
+# SQLite
 ## 테이블 생성
 ```python
 import sqlite3  # Python 기본 SQLite 모듈
