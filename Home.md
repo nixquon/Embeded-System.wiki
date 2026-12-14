@@ -3,7 +3,7 @@
 * [8주차 텀프로젝트 시안](https://github.com/nixquon/Embeded-System/wiki/8%EC%A3%BC%EC%B0%A8-%ED%85%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%95%88)
 * [스마트 전력 모니터링 시스템 ‐ 프로젝트 기획서](https://github.com/nixquon/Embeded-System/wiki/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%A0%84%EB%A0%A5-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 * [프로젝트 진도 보고서](https://github.com/nixquon/Embeded-System/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A7%84%EB%8F%84-%EB%B3%B4%EA%B3%A0%EC%84%9C)
-* [프로젝트 보고서](https://github.com/nixquon/Embeded-System/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+* [프로젝트 중간 보고서 2](https://github.com/nixquon/Embeded-System/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 * [프로젝트 최종 보고서](https://github.com/nixquon/Embeded-System/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 
 ## 한세대 임베디드시스템 강의 리포트
